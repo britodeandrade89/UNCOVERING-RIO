@@ -189,20 +189,20 @@ const placesData = [
     title: { pt: "Cristo Redentor", en: "Christ the Redeemer", fr: "Christ Rédempteur", es: "Cristo Redentor" },
     desc: { pt: "O maior ícone do Brasil, coroa o topo do Corcovado. Uma grandiosa estátua Art Déco de 1931. É obrigatório! Você viverá a experiência máxima mundial e garantirá a foto mais icônica que despertará o desejo de todos no Instagram. Visitar o Rio e não subir o Cristo é não ter vindo.", en: "Brazil’s biggest icon crowns the Corcovado. A grand Art Deco statue from 1931. It is a must-do! You will live the ultimate world-class experience and capture the most iconic photo that triggers instant envy on Instagram. Visiting Rio without seeing Christ is not visiting at all.", fr: "La plus grande icône du Brésil couronne le Corcovado. Une statue Art Déco de 1931. C'est incontournable ! Vous vivrez l'expérience ultime et capturerez la photo emblématique qui suscitera l'envie sur Instagram. Visiter Rio sans voir le Christ, c’est ne pas y être allé.", es: "El mayor ícono de Brasil corona el Corcovado. Una grandiosa estatua Art Déco de 1931. ¡Debe hacerlo! Vivirá la máxima experiencia mundial y obtendrá la foto más icónica que despertará envidia en Instagram. Visitar Río sin ver al Cristo es no haber venido." },
     days: { pt: "Todos os dias", en: "Every day", fr: "Tous les jours", es: "Todos los días" },
-    image: "https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?auto=format&fit=crop&q=100&w=600"
+    image: "https://images.unsplash.com/photo-1549557451-b8ef14115e4f?auto=format&fit=crop&q=100&w=600"
   },
   {
     id: "pao", category: "day", hours: 3, ticket: true,
     title: { pt: "Pão de Açúcar", en: "Sugarloaf Mountain", fr: "Pain de Sucre", es: "Pan de Azúcar" },
     desc: { pt: "Um monolito natural famoso. Seu bondinho histórico de 1912 já transportou realeza e celebridades. A experiência de subir aos céus numa cabine de vidro é indispensável. Oferece o anoitecer premium do país. Perder essa vista não é uma opção para quem exige o melhor.", en: "A world-famous natural monolith. Its historic 1912 cable car has transported royalty and celebrities. Ascending to the skies in a glass cabin is an absolute must. It offers the most premium sunset in the country. Missing this view is simply not an option for top-tier travelers.", fr: "Un monolithe naturel. Son téléphérique de 1912 a transporté des stars et la royauté. Monter en cabine vitrée est indispensable pour vivre le coucher de soleil le plus premium. Manquer cette vue n'est pas une option pour ceux qui exigent le meilleur.", es: "Un monolito natural famoso. Su teleférico de 1912 ha transportado celebridades. Subir en la cabina de cristal es indispensable. Ofrece el atardecer más premium del país. Perderse esta vista no es opción para quienes buscan disfrutar lo mejor." },
     days: { pt: "Todos os dias", en: "Every day", fr: "Tous les jours", es: "Todos los días" },
-    image: "https://images.unsplash.com/photo-1552554746-d82c4cc31230?auto=format&fit=crop&q=100&w=600"
+    image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&q=100&w=600"
   },
   {
     id: "centro", category: "day", hours: 2,
     title: { pt: "Centro Histórico & Praça XV", en: "Historical Center & Praça XV", fr: "Centre Historique & Praça XV", es: "Centro Histórico y Praça XV" },
     desc: { pt: "Onde o Brasil colonial e imperial tomou forma. Palcos reais e vielas cheias de segredos. Uma verdadeira imersão na cultura de elite do século XIX. Uma oportunidade exclusiva de caminhar pela história viva e entender a ascensão de um império. Não fique de fora.", en: "Where colonial and imperial Brazil took shape. Royal stages and alleys full of secrets. A true immersion into 19th-century elite culture. An exclusive chance to walk through living history and understand an empire. Don’t miss out on grasping Rio's true essence.", fr: "Là où le Brésil impérial a pris forme. Palais et ruelles pleines de secrets. Une véritable immersion dans l'élite du 19ème. Une occasion exclusive de marcher dans l'histoire vivante. Ne passez pas à côté de la véritable essence de Rio.", es: "Donde el Brasil imperial tomó forma. Palacios y callejones secretos. Inmersión en la élite del siglo XIX. Una oportunidad exclusiva de caminar por la historia viva y comprender el auge de un imperio. No se quede afuera de la verdadera esencia." },
-    days: { pt: "Segunda a Sexta", en: "Monday to Friday", fr: "Lundi au Vendredi", es: "Lunes a Viernes" },
+    days: { pt: "Todos os dias", en: "Every day", fr: "Tous les jours", es: "Todos los días" },
     image: "https://images.unsplash.com/photo-1628151015968-3a4429e9ef04?auto=format&fit=crop&q=100&w=600"
   },
   {
@@ -594,7 +594,7 @@ Gostaria de ver as opções de datas disponíveis para agendarmos!`;
             <div className="h-1 w-12 bg-yellow-400 rounded-full"></div>
           </div>
           
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
             
             <div className="flex flex-col group items-center">
               <div className="w-full aspect-square rounded-2xl overflow-hidden relative mb-4 shadow-md bg-slate-100">
@@ -606,8 +606,7 @@ Gostaria de ver as opções de datas disponíveis para agendarmos!`;
 
             <div className="flex flex-col group items-center">
               <div className="w-full aspect-square rounded-2xl overflow-hidden relative mb-4 shadow-md bg-slate-100">
-                {/* Updated requested water bottle link */}
-                <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1548839140-29a749e1bc4c?auto=format&fit=crop&q=80&w=600')" }}></div>
+                <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&q=80&w=600')" }}></div>
                 <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors"></div>
               </div>
               <p className="text-sm font-bold text-slate-800 text-center uppercase tracking-wide leading-tight">{t.inc_water}</p>
@@ -615,7 +614,7 @@ Gostaria de ver as opções de datas disponíveis para agendarmos!`;
 
             <div className="flex flex-col group items-center">
               <div className="w-full aspect-square rounded-2xl overflow-hidden relative mb-4 shadow-md bg-slate-100">
-                <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=600')" }}></div>
+                <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&q=80&w=600')" }}></div>
                 <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors"></div>
               </div>
               <p className="text-sm font-bold text-slate-800 text-center uppercase tracking-wide leading-tight">{t.inc_polaroid}</p>
@@ -623,15 +622,7 @@ Gostaria de ver as opções de datas disponíveis para agendarmos!`;
 
             <div className="flex flex-col group items-center">
               <div className="w-full aspect-square rounded-2xl overflow-hidden relative mb-4 shadow-md bg-slate-100">
-                <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&q=80&w=600')" }}></div>
-                <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors"></div>
-              </div>
-              <p className="text-sm font-bold text-slate-800 text-center uppercase tracking-wide leading-tight">{t.inc_gift}</p>
-            </div>
-
-            <div className="flex flex-col group items-center">
-              <div className="w-full aspect-square rounded-2xl overflow-hidden relative mb-4 shadow-md bg-slate-100">
-                <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1528746200230-058b29be3121?auto=format&fit=crop&q=80&w=600')" }}></div>
+                <div className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1517409241940-0585aa0cc1fc?auto=format&fit=crop&q=80&w=600')" }}></div>
                 <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors"></div>
               </div>
               <p className="text-sm font-bold text-slate-800 text-center uppercase tracking-wide leading-tight">{t.inc_repellent}</p>
